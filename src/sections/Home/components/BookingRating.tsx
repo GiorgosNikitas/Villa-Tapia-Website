@@ -1,11 +1,10 @@
+import { BOOKING_URL } from '@/globals';
 import { ArrowUpRight } from 'lucide-react';
 
 export const BookingRating = () => {
-  const bookingUrl = 'https://www.booking.com/hotel/gr/villa-tapia.html';
-
   return (
     <a
-      href={bookingUrl}
+      href={BOOKING_URL}
       target="_blank"
       rel="noopener noreferrer"
       className="
