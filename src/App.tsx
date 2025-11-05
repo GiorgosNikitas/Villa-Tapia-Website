@@ -1,7 +1,10 @@
 import './App.css';
 import Navbar from './components/custom/Navbar/Navbar';
+import Footer from './sections/Footer/Footer';
 import Gallery from './sections/Gallery/Gallery';
 import Home from './sections/Home/Home';
+import Information from './sections/Information/Information';
+import Location from './sections/Location/Location';
 
 function App() {
   const sections = ['home', 'gallery', 'information', 'location', 'booking', 'contact'];
@@ -14,8 +17,12 @@ function App() {
 
       <Gallery />
 
+      <Information />
+
+      <Location />
+
       {/* Other sections (demo placeholders) */}
-      {sections.slice(2).map((s) => (
+      {sections.slice(4).map((s) => (
         <section
           id={s}
           key={s}
@@ -24,6 +31,8 @@ function App() {
           <h2 className="text-4xl font-semibold text-gray-800 capitalize">{s} Section</h2>
         </section>
       ))}
+
+      <Footer />
     </div>
   );
 }

@@ -72,7 +72,7 @@
 
   --muted: oklch(0.73 0.09 205);
   /* #5EA8C1 – soft sky blue */
-  --muted-foreground: oklch(0.98 0.01 260);
+  --muted-foreground: oklch(58.578% 0.002 248.616);
 
   --destructive: oklch(0.57 0.21 25);
   /* subtle red-brown for alerts */

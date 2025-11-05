@@ -21,7 +21,7 @@ const Gallery = () => {
         py-5 px-4 transition-all duration-500 ease-[cubic-bezier(0.4,0,0.2,1)]
         ${
           isScrolled
-            ? 'mt-[-3rem] rounded-t-[2rem] shadow-2xl bg-background backdrop-blur-none'
+            ? 'mt-[-3rem] rounded-t-[2rem] bg-background backdrop-blur-none'
             : 'mt-0 rounded-none shadow-none bg-background'
         }
       `}
